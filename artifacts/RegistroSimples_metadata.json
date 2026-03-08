@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "dadoLogado",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_novaInfo",
+						"type": "string"
+					}
+				],
+				"name": "registrarInformacao",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"RegistroSimples.sol": "RegistroSimples"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"RegistroSimples.sol": {
+			"keccak256": "0x465aee3c04c38625b28c59a70039363a7bac114fb5698a5c05a0b4348fcb4eaf",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://bae8315865df4e37e95ef84c04cff06b84612096161259957b78c35f3f56a445",
+				"dweb:/ipfs/QmaaUQ96A79rTX16dgNZdUC4SQ5b5wCDyUgdTKowGtwLbK"
+			]
+		}
+	},
+	"version": 1
+}
